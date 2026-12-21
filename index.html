@@ -2,335 +2,274 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Al Ufuq Universal Services is a technology partner in Oman, delivering AI solutions, custom web and mobile applications, and flexible IT support.">
-  <meta name="theme-color" content="#102a36">
-  <title>Al Ufuq Universal Services | Technology Solutions in Oman</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#091d26">
+  <meta name="description" content="Al Ufuq Universal Services is a technology and digital product company in Oman, developing intelligent platforms, AI solutions, custom web and mobile applications, and business technology services.">
+  <title>Al Ufuq Universal Services | Technology & Innovation in Oman</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
-    :root {
-      --ink:#102a36; --deep:#0b2632; --paper:#fff; --canvas:#f4f6f3;
-      --muted:#526971; --accent:#087f71; --mint:#a8eac8; --line:#dce6e2;
-      --display:'Space Grotesk',system-ui,sans-serif; --body:'DM Sans',system-ui,sans-serif;
-      --container:1240px;
-    }
-    *,*::before,*::after{box-sizing:border-box}
-    html{scroll-behavior:smooth;scroll-padding-top:100px}
-    body{margin:0;font:16px/1.65 var(--body);color:var(--ink);background:var(--paper)}
-    a{color:inherit;text-decoration:none}
-    button{font:inherit}
-    img{display:block;width:100%;object-fit:cover}
-    h1,h2,h3,p{margin:0}
-    h1,h2,h3{font-family:var(--display);line-height:1.12;letter-spacing:-.045em}
-    h1{font-size:clamp(3rem,5.5vw,5.5rem);font-weight:600}
-    h2{font-size:clamp(2.15rem,4.1vw,3.65rem);font-weight:600}
-    h3{font-size:1.5rem;font-weight:600}
-    p{color:var(--muted)}
-    .wrap{width:min(var(--container),100%);padding-inline:clamp(20px,4vw,52px);margin-inline:auto}
-    .section{padding-block:clamp(68px,8.5vw,124px)}
-    .skip{position:fixed;top:12px;left:12px;z-index:100;transform:translateY(-180%);background:white;color:var(--ink);padding:12px 18px;border-radius:6px}
-    .skip:focus{transform:none}
-    :focus-visible{outline:3px solid #008b78;outline-offset:5px}
-    .dark :focus-visible{outline-color:var(--mint)}
-    header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
-    .nav-wrap{display:flex;align-items:center;justify-content:space-between;min-height:82px;gap:24px}
-    .brand{display:inline-flex;align-items:center;gap:11px;flex-shrink:0}
-    .brand-mark{display:grid;place-content:center;width:43px;height:43px;border-radius:10px;background:var(--ink);color:var(--mint);font:700 1.45rem var(--display);letter-spacing:-.12em;padding-right:3px}
-    .brand-name{font-family:var(--display);font-size:1.2rem;font-weight:700;line-height:1.05;letter-spacing:-.06em}
-    .brand-name small{display:block;margin-top:4px;font:600 .58rem/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-    nav{display:flex;align-items:center;gap:clamp(18px,2.5vw,34px)}
-    nav>a:not(.button){font-size:.9rem;font-weight:600;color:var(--muted);padding-block:12px}
-    nav>a:not(.button):hover{color:var(--accent)}
-    .button{display:inline-flex;align-items:center;justify-content:center;gap:18px;min-height:51px;padding:13px 22px;border:1px solid transparent;border-radius:6px;font-weight:700;font-size:.94rem;line-height:1.3;transition:background .2s,color .2s,border-color .2s}
-    .button .arrow{font-size:1.25rem;line-height:1}
-    .button-primary{background:var(--ink);color:white}
-    .button-primary:hover{background:var(--accent)}
-    .button-mint{background:var(--mint);color:var(--ink)}
-    .button-mint:hover{background:#c7f5dd}
-    .button-outline{border-color:#60808a;color:white}
-    .button-outline:hover{background:#214451;border-color:#a4c8c9}
-    .menu-toggle{display:none;background:white;border:1px solid var(--line);border-radius:6px;min-height:44px;padding:8px 13px;color:var(--ink);font-weight:700}
-    .hero{position:relative;background:var(--deep);color:white;overflow:hidden}
-    .hero-inner{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:clamp(30px,5vw,72px);padding-block:clamp(58px,8vw,106px)}
-    .hero-content{position:relative;z-index:1}
-    .kicker{display:flex;align-items:center;gap:9px;color:var(--accent);font-size:.76rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin-bottom:20px}
-    .kicker::before{content:'';width:8px;height:8px;border-radius:50%;background:currentColor;flex-shrink:0}
-    .dark .kicker{color:var(--mint)}
-    .hero h1{max-width:760px}
-    .hero h1 span{color:var(--mint)}
-    .hero p{color:#c7d9dc;font-size:clamp(1.05rem,1.6vw,1.2rem);max-width:565px;margin-top:26px}
-    .actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-top:36px}
-    .hero-media{position:relative;border-radius:16px;overflow:hidden;min-width:0;background:linear-gradient(145deg,#214956,#0a1925);isolation:isolate}
-    .hero-media img{height:clamp(330px,39vw,510px);filter:saturate(.75)}
-    .hero-media::after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#0b2632e8 0%,transparent 58%);pointer-events:none}
-    .media-caption{position:absolute;bottom:24px;left:25px;right:25px;z-index:1;color:white;font:500 clamp(1.12rem,1.8vw,1.55rem)/1.3 var(--display)}
-    .scope-strip{border-bottom:1px solid var(--line);background:var(--canvas)}
-    .scope-row{display:grid;grid-template-columns:1.2fr repeat(3,1fr);gap:20px;align-items:center;padding-block:26px}
-    .scope-row>span:first-child{font-size:.85rem;font-weight:700;color:var(--muted)}
-    .scope-row>span:not(:first-child){font-weight:600;border-inline-start:1px solid #cddbd6;padding-inline-start:24px;font-size:.98rem}
-    .section-head{display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:end;margin-bottom:42px}
-    .section-head h2{max-width:750px}
-    .section-head p{max-width:465px;justify-self:end;font-size:1.06rem}
-    .service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-    .service-card{display:flex;flex-direction:column;background:var(--canvas);border:1px solid var(--line);border-radius:12px;padding:25px;min-height:280px;transition:border-color .2s,background .2s;min-width:0}
-    .service-card:hover{background:#edf5ef;border-color:#83b7a5}
-    .service-icon{display:grid;place-items:center;background:#dcece4;color:#176857;width:48px;height:48px;border-radius:10px;font:600 1.45rem var(--display);margin-bottom:23px}
-    .service-card h3{margin-bottom:12px}
-    .service-card p{font-size:.97rem;margin-bottom:20px}
-    .service-card a{display:inline-flex;gap:8px;align-items:center;color:var(--accent);font-weight:700;font-size:.88rem;margin-top:auto;align-self:flex-start}
-    .service-card a:hover{text-decoration:underline}
-    .work{background:var(--canvas)}
-    .feature-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(36px,7vw,88px);align-items:center}
-    .feature-photo{margin:0;position:relative;overflow:hidden;border-radius:14px;background:#cce0d9}
-    .feature-photo img{height:clamp(290px,37vw,470px)}
-    .feature-content{max-width:630px}
-    .feature-content h2{margin-bottom:22px}
-    .feature-content p+p{margin-top:14px}
-    .text-link{display:inline-flex;gap:12px;align-items:center;color:var(--accent);font-weight:700;margin-top:26px;border-bottom:1px solid var(--accent)}
-    .text-link:hover{color:var(--ink);border-color:var(--ink)}
-    .project-type{font-weight:700;font-size:.9rem;color:var(--accent);margin-bottom:12px}
-    .benefits{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:0}
-    .benefits li{display:flex;gap:12px;align-items:center;border-bottom:1px solid var(--line);padding:13px 0;font-weight:600}
-    .benefits li:first-child{border-top:1px solid var(--line)}
-    .check{width:24px;height:24px;display:grid;place-items:center;background:#e2f1e8;border-radius:50%;color:#126c59;font-size:.88rem;flex-shrink:0}
-    .about{background:var(--deep);color:white}
-    .about .section-head{margin-bottom:40px;align-items:start}
-    .about p{color:#bdd1d5}
-    .approach{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;border:1px solid #36525b;border-radius:12px;background:#36525b;overflow:hidden}
-    .approach article{background:var(--deep);padding:30px}
-    .approach h3{color:var(--mint);margin-bottom:13px}
-    .approach p{font-size:.98rem}
-    .contact{padding-block:clamp(55px,8vw,100px)}
-    .contact-panel{background:#e3f2e8;border:1px solid #d1e5d9;border-radius:16px;padding:clamp(28px,6vw,76px);display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center}
-    .contact-panel h2{margin-bottom:16px}
-    .contact-panel p{max-width:540px}
-    .contact-actions{display:flex;flex-direction:column;align-items:flex-start;justify-self:end;gap:14px;max-width:100%}
-    .email{color:var(--accent);font-weight:600;overflow-wrap:anywhere}
-    .email:hover{text-decoration:underline}
-    footer{border-top:1px solid var(--line);padding-block:38px 24px}
-    .footer-main{display:flex;justify-content:space-between;gap:25px;align-items:center;padding-bottom:30px}
-    .footer-links{display:flex;gap:24px;flex-wrap:wrap;font-weight:600;color:var(--muted);font-size:.9rem}
-    .footer-links a:hover{color:var(--accent)}
-    .footer-bottom{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:22px;color:var(--muted);font-size:.83rem}
-    @media(max-width:1050px){.service-grid{grid-template-columns:repeat(2,1fr)}.service-card{min-height:235px}.hero-inner{grid-template-columns:1fr 1fr;gap:32px}.nav-wrap{gap:14px}nav{gap:18px}}
+    #ufuq-premium{--night:#091d26;--deep:#102e38;--paper:#f8f7f2;--ink:#102f38;--muted:#52656a;--jade:#bce8ce;--forest:#1d6657;--line:#d9ded6;font-family:"DM Sans",Arial,sans-serif;color:var(--ink);background:var(--paper);isolation:isolate;overflow:hidden}
+    #ufuq-premium *{box-sizing:border-box}
+    #ufuq-premium a{color:inherit;text-decoration:none}
+    #ufuq-premium h1,#ufuq-premium h2,#ufuq-premium h3,#ufuq-premium p{margin:0}
+    #ufuq-premium h1,#ufuq-premium h2,#ufuq-premium h3{font-family:"Space Grotesk","DM Sans",Arial,sans-serif;letter-spacing:-.055em;font-weight:600;line-height:1.04}
+    #ufuq-premium .frame{padding-inline:clamp(18px,4vw,48px);max-width:1280px;margin:auto}
+    #ufuq-premium .top{background:var(--night);color:#f7f7ef;border-bottom:1px solid #ffffff24}
+    #ufuq-premium .nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    #ufuq-premium .identity{display:flex;align-items:center;gap:10px}
+    #ufuq-premium .mark{display:grid;place-items:center;width:37px;height:37px;border-radius:50%;border:1px solid var(--jade);color:var(--jade);font-size:14px;font-weight:700;letter-spacing:-.09em}
+    #ufuq-premium .mark b{font-weight:600}
+    #ufuq-premium .wordmark{font-size:16px;font-weight:700;letter-spacing:.05em;line-height:1.15}
+    #ufuq-premium .wordmark small{display:block;font-size:9px;letter-spacing:.1em;font-weight:500;opacity:.78;margin-top:3px}
+    #ufuq-premium .navlinks{display:flex;align-items:center;gap:clamp(12px,2.2vw,27px);font-size:12px;color:#c9d8d7}
+    #ufuq-premium .navlinks a:hover{color:var(--jade)}
+    #ufuq-premium .navcontact{font-size:12px;padding:9px 14px;border:1px solid #a3d1b9;border-radius:4px;color:var(--jade);white-space:nowrap}
+    #ufuq-premium .hero{background:var(--night);color:#faf9f0;position:relative;overflow:hidden}
+    #ufuq-premium .hero .frame{position:relative;min-height:404px;display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:18px;padding-block:64px}
+    #ufuq-premium .hero-text{position:relative;z-index:2}
+    #ufuq-premium .eyebrow{font-size:10px;letter-spacing:.17em;font-weight:600;text-transform:uppercase;display:flex;align-items:center;gap:8px;margin-bottom:18px}
+    #ufuq-premium .eyebrow:before{content:"";width:16px;height:1px;background:currentColor}
+    #ufuq-premium .hero .eyebrow{color:var(--jade)}
+    #ufuq-premium h1{font-size:clamp(39px,5.8vw,72px);line-height:1.03}
+    #ufuq-premium h1 em{font-style:normal;color:var(--jade)}
+    #ufuq-premium .lede{font-size:14px;color:#b9cdce;line-height:1.7;max-width:455px;margin-top:22px}
+    #ufuq-premium .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:27px}
+    #ufuq-premium .primary,#ufuq-premium .secondary{display:inline-flex;align-items:center;justify-content:center;gap:13px;min-height:43px;padding:11px 16px;font-size:12px;font-weight:700;border-radius:4px;white-space:nowrap}
+    #ufuq-premium .primary{background:var(--jade);color:#123128}
+    #ufuq-premium .secondary{border:1px solid #68868b;color:#f7f8f3}
+    #ufuq-premium .primary:hover{background:#dcf8e6}
+    #ufuq-premium .art{height:clamp(270px,35vw,415px);position:relative;border-radius:3px;overflow:hidden;background:radial-gradient(ellipse at 52% 60%,#23a78c43,transparent 55%),linear-gradient(150deg,#112f3b 0%,#142c35 57%,#07191f 100%);border:1px solid #3b5c5e}
+    #ufuq-premium .art:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 42px,#c0f7da0c 43px 44px),repeating-linear-gradient(0deg,transparent 0 42px,#c0f7da0c 43px 44px);mask-image:radial-gradient(ellipse,#000 10%,transparent 85%)}
+    #ufuq-premium .orb{position:absolute;width:70%;aspect-ratio:1;left:16%;top:6%;border-radius:50%;background:radial-gradient(circle at 38% 30%,#c5fae2 0%,#70c8b1 10%,#276e66 28%,#0b3035 55%,#0b252b 68%,#57ae95 70%,#0e3237 73%);box-shadow:0 0 60px #7eeacb25, inset -20px -25px 40px #06191dc9;transform:rotate(-24deg)}
+    #ufuq-premium .orbit{position:absolute;width:88%;height:35%;left:6%;top:37%;border:1px solid #d6f4e0ad;border-radius:50%;transform:rotate(-28deg);box-shadow:0 0 18px #88e3c733}
+    #ufuq-premium .orbit.two{transform:rotate(28deg);border-color:#80bdb390}
+    #ufuq-premium .horizon{position:absolute;left:-8%;right:-8%;bottom:-14%;height:45%;border-radius:50% 50% 0 0;background:linear-gradient(#658d81,#1f4742 10%,#122e32 37%,#091d26 75%);border-top:1px solid #c1dec0;box-shadow:0 -10px 70px #6cb58d36}
+    #ufuq-premium .star{position:absolute;width:5px;height:5px;background:#c4f9e6;box-shadow:0 0 13px 4px #b6ffe65c;border-radius:50%}
+    #ufuq-premium .star.one{left:20%;top:20%}
+    #ufuq-premium .star.two{left:82%;top:43%}
+    #ufuq-premium .star.three{left:63%;top:12%}
+    #ufuq-premium .strip{background:#e2eadf;border-bottom:1px solid #ccd9ce}
+    #ufuq-premium .strip .frame{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-block:16px;font-size:11px;font-weight:600;color:#29483f}
+    #ufuq-premium .strip span:first-child{color:#64766e}
+    #ufuq-premium .services{padding-block:45px 48px}
+    #ufuq-premium .headrow{display:grid;grid-template-columns:1.1fr .9fr;align-items:end;gap:25px;margin-bottom:24px}
+    #ufuq-premium .headrow h2,#ufuq-premium .work h2,#ufuq-premium .contact h2{font-size:clamp(29px,4vw,48px)}
+    #ufuq-premium .headrow p,#ufuq-premium .work p{font-size:13px;line-height:1.65;color:var(--muted)}
+    #ufuq-premium .services .eyebrow,#ufuq-premium .work .eyebrow{color:var(--forest);margin-bottom:10px}
+    #ufuq-premium .servicegrid{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line)}
+    #ufuq-premium .service{padding:24px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);min-width:0;display:flex;flex-direction:column;align-items:flex-start}
+    #ufuq-premium .service:nth-child(3n){border-right:0}
+    #ufuq-premium .service:nth-child(n+4){border-bottom:0}
+    #ufuq-premium .service:last-child{border-right:0}
+    #ufuq-premium .icon{display:grid;place-items:center;width:39px;height:39px;border:1px solid #9bc7ab;border-radius:50%;color:var(--forest);margin-bottom:22px}
+    #ufuq-premium .icon span{font-size:19px;font-weight:600;line-height:1}
+    #ufuq-premium .service h3{font-size:18px;margin-bottom:8px}
+    #ufuq-premium .service p{font-size:12px;line-height:1.6;color:var(--muted);margin-bottom:16px}
+    #ufuq-premium .service a{font-size:11px;font-weight:700;color:var(--forest);margin-top:auto}
+    #ufuq-premium .work{background:#e9eee5;padding-block:38px;display:block}
+    #ufuq-premium .work .frame{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+    #ufuq-premium .projectvisual{background:#183b3c;border:1px solid #325b54;min-height:194px;padding:24px;border-radius:3px;display:flex;flex-direction:column;justify-content:space-between;color:#e8f4e7;position:relative;overflow:hidden}
+    #ufuq-premium .projectvisual:after{content:"";position:absolute;width:230px;height:230px;border:1px solid #84b69866;bottom:-108px;right:-35px;border-radius:50%;box-shadow:0 0 0 30px #84b69822,0 0 0 60px #84b69811,0 0 0 90px #84b69809}
+    #ufuq-premium .projectvisual .tag{color:#a4cbb7;font-size:11px;text-transform:uppercase;letter-spacing:.12em}
+    #ufuq-premium .projectvisual strong{font-size:29px;line-height:1.1;letter-spacing:-.055em;max-width:240px;z-index:1}
+    #ufuq-premium .work h2{font-size:clamp(25px,3.5vw,39px);margin-bottom:13px}
+    #ufuq-premium .work a{display:inline-block;font-size:12px;font-weight:700;color:var(--forest);margin-top:18px;border-bottom:1px solid}
+    #ufuq-premium .contact{background:var(--night);color:#f4f6ed}
+    #ufuq-premium .contact .frame{padding-block:36px;display:flex;align-items:center;justify-content:space-between;gap:25px;flex-wrap:wrap}
+    #ufuq-premium .contact h2{font-size:clamp(27px,4vw,41px);margin-bottom:8px}
+    #ufuq-premium .contact p{font-size:12px;color:#b9cdce}
+    #ufuq-premium footer{background:#07161d;color:#b9cdce;font-size:10px}
+    #ufuq-premium footer .frame{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-block:18px}
+    #ufuq-premium .work .project-section{display:block}
+    #ufuq-premium .project-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    #ufuq-premium .project-card{background:#f8f7f2;border:1px solid #cad9ce;overflow:hidden;border-radius:4px}
+    #ufuq-premium .projectvisual{border:0;border-radius:0;min-height:210px}
+    #ufuq-premium .projectvisual strong{position:relative;z-index:2;max-width:215px;font-size:clamp(23px,3vw,31px)}
+    #ufuq-premium .project-body{padding:22px}
+    #ufuq-premium .project-body h3{font-size:21px;margin-bottom:10px}
+    #ufuq-premium .marketplace-art{background:linear-gradient(145deg,#193c3c,#0a252b)}
+    #ufuq-premium .education-art{background:linear-gradient(145deg,#3d5144,#1b3c35)}
+    #ufuq-premium .commerce-shapes,#ufuq-premium .education-shapes{position:absolute;right:15px;top:45px;display:grid;grid-template-columns:repeat(2,35px);gap:8px;transform:rotate(-13deg);z-index:1}
+    #ufuq-premium .commerce-shapes span,#ufuq-premium .education-shapes span{height:44px;border:1px solid #a9d9b99c;border-radius:6px;background:linear-gradient(135deg,#96d8b75b,#d2f5d61a)}
+    #ufuq-premium .commerce-shapes span:last-child{grid-column:span 2}
+    #ufuq-premium .education-shapes{transform:rotate(12deg);grid-template-columns:repeat(1,52px)}
+    #ufuq-premium .education-shapes span{height:25px;border-radius:2px}
+    #ufuq-premium .about{background:#dce9df;padding-block:38px}
+    #ufuq-premium .about .frame{display:grid;grid-template-columns:1fr .85fr;gap:40px;align-items:center}
+    #ufuq-premium .about h2{font-size:clamp(30px,4vw,46px);margin-bottom:15px}
+    #ufuq-premium .about p{font-size:13px;line-height:1.65;color:#52655c}
+    #ufuq-premium .about .eyebrow{color:var(--forest)}
+    #ufuq-premium .purpose{display:grid;gap:16px;border-left:1px solid #b8c9bd;padding-left:24px}
+    #ufuq-premium .purpose h3{font-size:20px;margin-bottom:7px}
     @media(max-width:760px){
-      html{scroll-padding-top:80px}
-      .nav-wrap{min-height:70px;flex-wrap:wrap;gap:0;position:relative}
-      .menu-toggle{display:block}
-      nav{display:none;flex-direction:column;align-items:stretch;gap:0;width:100%;padding:10px 0 20px}
-      nav.is-open{display:flex}
-      nav>a:not(.button){padding:13px 5px;border-top:1px solid var(--line)}
-      nav .button{margin-top:10px}
-      .hero-inner,.section-head,.feature-grid,.contact-panel{grid-template-columns:1fr}
-      .hero-inner{gap:40px}
-      .hero h1{font-size:clamp(2.85rem,10vw,4.5rem)}
-      .hero p{margin-top:20px}
-      .hero-media img{height:clamp(250px,68vw,420px)}
-      .scope-row{grid-template-columns:1fr 1fr;gap:14px;padding-block:22px}
-      .scope-row>span:not(:first-child){border:0;padding:0}
-      .section-head{gap:16px;margin-bottom:30px}
-      .section-head p{justify-self:start}
-      .feature-grid{gap:30px}
-      .feature-photo img{height:clamp(240px,60vw,410px)}
-      .startup .feature-photo{grid-row:1}
-      .approach{grid-template-columns:1fr}
-      .contact-actions{justify-self:start}
-      .footer-main{align-items:flex-start;flex-direction:column}
+      #ufuq-premium .project-grid,#ufuq-premium .about .frame{grid-template-columns:1fr}
+      #ufuq-premium .purpose{padding-left:0;border-left:0;border-top:1px solid #b8c9bd;padding-top:20px}
+      #ufuq-premium .about .frame{gap:22px}
+      #ufuq-premium .projectvisual strong{max-width:205px}
+
+      #ufuq-premium .nav{padding-block:14px}
+      #ufuq-premium .navlinks{order:3;flex-basis:100%;gap:15px;flex-wrap:wrap}
+      #ufuq-premium .hero .frame{grid-template-columns:1fr;padding-block:38px;gap:28px}
+      #ufuq-premium .art{height:250px}
+      #ufuq-premium .orb{width:55%;left:23%;top:3%;max-width:250px}
+      #ufuq-premium .headrow,#ufuq-premium .work .frame{grid-template-columns:1fr;gap:17px}
+      #ufuq-premium .servicegrid{grid-template-columns:1fr 1fr}
+      #ufuq-premium .service{padding:18px 12px;border-bottom:1px solid var(--line)}
+      #ufuq-premium .service:nth-child(3n){border-right:1px solid var(--line)}
+      #ufuq-premium .service:nth-child(2n){border-right:0}
+      #ufuq-premium .service:nth-child(n+5){border-bottom:0}
+      #ufuq-premium .strip .frame{gap:10px;font-size:10px}
     }
-    @media(max-width:460px){
-      .brand-mark{width:38px;height:38px}
-      .brand-name{font-size:1.1rem}
-      .service-grid{grid-template-columns:1fr}
-      .service-card{min-height:auto;padding:23px}
-      .service-icon{margin-bottom:16px}
-      .actions{display:grid;grid-template-columns:1fr}
-      .scope-row{grid-template-columns:1fr}
-      .scope-row>span:first-child{margin-bottom:2px}
-      .scope-row>span:not(:first-child){padding-inline-start:13px;border-inline-start:2px solid #a8c6b6}
-      .approach article{padding:24px}
-      .footer-links{gap:14px}
+    @media(max-width:350px){#ufuq-premium .navcontact{padding:8px}#ufuq-premium .wordmark{font-size:14px}#ufuq-premium .servicegrid{grid-template-columns:1fr}#ufuq-premium .service{border-right:0!important;border-bottom:1px solid var(--line)!important}#ufuq-premium .service:last-child{border-bottom:0!important}}
+
+    html{scroll-behavior:smooth}
+    body{margin:0;background:#f8f7f2}
+    #ufuq-premium{font-size:16px;line-height:1.55}
+    #ufuq-premium .skip-link{position:absolute;left:12px;top:12px;z-index:10;background:#fff;color:#102f38;padding:12px 18px;transform:translateY(-160%);border-radius:4px}
+    #ufuq-premium .skip-link:focus{transform:none}
+    #ufuq-premium :focus-visible{outline:3px solid #16876f;outline-offset:4px}
+    #ufuq-premium .top :focus-visible,#ufuq-premium .hero :focus-visible,#ufuq-premium .contact :focus-visible{outline-color:var(--jade)}
+    #ufuq-premium .nav{min-height:86px}
+    #ufuq-premium .mark{width:43px;height:43px;font-size:15px}
+    #ufuq-premium .wordmark{font-size:18px}
+    #ufuq-premium .wordmark small{font-size:10px}
+    #ufuq-premium .navlinks{font-size:14px}
+    #ufuq-premium .navcontact{font-size:14px;padding:11px 17px;min-height:44px;display:inline-flex;align-items:center}
+    #ufuq-premium .nav .mobile-contact,#ufuq-premium .menu-toggle{display:none}
+    #ufuq-premium .hero .frame{min-height:clamp(480px,51vw,650px);padding-block:clamp(56px,7vw,108px)}
+    #ufuq-premium h1{font-size:clamp(44px,6vw,86px)}
+    #ufuq-premium .eyebrow{font-size:12px}
+    #ufuq-premium .lede{font-size:clamp(16px,1.6vw,19px);max-width:570px}
+    #ufuq-premium .primary,#ufuq-premium .secondary{font-size:14px;min-height:48px;padding:12px 20px}
+    #ufuq-premium .art{height:clamp(300px,38vw,490px)}
+    #ufuq-premium .strip .frame{font-size:14px;padding-block:22px}
+    #ufuq-premium .services{padding-block:clamp(60px,7vw,100px)}
+    #ufuq-premium .headrow{margin-bottom:36px}
+    #ufuq-premium .headrow h2,#ufuq-premium .work h2{font-size:clamp(33px,4.2vw,58px)}
+    #ufuq-premium .headrow p,#ufuq-premium .work p,#ufuq-premium .about p{font-size:16px}
+    #ufuq-premium .service{padding:30px}
+    #ufuq-premium .service h3{font-size:22px}
+    #ufuq-premium .service p{font-size:15px}
+    #ufuq-premium .service a,#ufuq-premium .work a{font-size:14px}
+    #ufuq-premium .icon{width:46px;height:46px}
+    #ufuq-premium .work,#ufuq-premium .about{padding-block:clamp(60px,7vw,96px)}
+    #ufuq-premium .projectvisual{min-height:275px;padding:30px}
+    #ufuq-premium .projectvisual strong{max-width:300px;font-size:clamp(27px,3.1vw,40px)}
+    #ufuq-premium .projectvisual .tag{font-size:12px}
+    #ufuq-premium .project-body{padding:28px}
+    #ufuq-premium .project-body h3{font-size:24px}
+    #ufuq-premium .contact .frame{padding-block:clamp(45px,6vw,75px)}
+    #ufuq-premium .contact p{font-size:15px}
+    #ufuq-premium footer{font-size:13px}
+    #ufuq-premium footer .frame{padding-block:24px}
+    @media(max-width:900px){#ufuq-premium .navlinks{gap:13px}#ufuq-premium .nav{gap:12px}}
+    @media(max-width:760px){
+      #ufuq-premium .nav{min-height:74px;padding-block:12px}
+      #ufuq-premium .nav>.navcontact{display:none}
+      #ufuq-premium .nav .mobile-contact{display:block}
+      #ufuq-premium .navlinks{font-size:14px}
+      .js #ufuq-premium .menu-toggle{display:inline-flex;gap:8px;align-items:center;border:1px solid #68868b;background:transparent;color:#f8f7f2;padding:9px 13px;min-height:44px;border-radius:4px;font-family:inherit;font-size:14px;font-weight:600;line-height:1.2}
+      .js #ufuq-premium .navlinks{display:none}
+      .js #ufuq-premium .navlinks.is-open{display:flex;flex-direction:column;align-items:stretch;gap:0;padding-top:10px}
+      .js #ufuq-premium .navlinks a{padding:12px 0;border-top:1px solid #ffffff24}
+      #ufuq-premium .hero .frame{min-height:auto;padding-block:40px;gap:28px}
+      #ufuq-premium h1{font-size:clamp(40px,10vw,65px)}
+      #ufuq-premium .art{height:clamp(240px,65vw,400px)}
+      #ufuq-premium .strip .frame{font-size:13px}
+      #ufuq-premium .service{padding:20px 14px}
+      #ufuq-premium .service h3{font-size:19px}
+      #ufuq-premium .service p{font-size:14px}
+      #ufuq-premium .projectvisual{min-height:215px;padding:23px}
+      #ufuq-premium .projectvisual strong{max-width:210px}
+      #ufuq-premium .project-body{padding:20px}
     }
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+    @media(max-width:420px){
+      #ufuq-premium .actions{display:grid;grid-template-columns:1fr}
+      #ufuq-premium .servicegrid{grid-template-columns:1fr}
+      #ufuq-premium .service{border-right:0!important;border-bottom:1px solid var(--line)!important;padding:22px}
+      #ufuq-premium .service:last-child{border-bottom:0!important}
+    }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
   </style>
-  <noscript><style>@media(max-width:760px){.menu-toggle{display:none}nav{display:flex}header{position:static}}</style></noscript>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header>
-    <div class="wrap nav-wrap">
-      <a class="brand" href="#" aria-label="Al Ufuq Universal Services home">
-        <span class="brand-mark" aria-hidden="true">AU</span>
-        <span class="brand-name">AL UFUQ<small>Universal Services</small></span>
-      </a>
-      <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false">Menu <span aria-hidden="true">☰</span></button>
-      <nav id="main-nav" aria-label="Main navigation">
-        <a href="#services">Services</a>
-        <a href="#work">Our Work</a>
-        <a href="#startups">Startups</a>
-        <a href="#about">About Us</a>
-        <a class="button button-primary" href="#contact">Let's talk <span class="arrow" aria-hidden="true">↗</span></a>
-      </nav>
+<div id="ufuq-premium">
+
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="top">
+    <div class="frame nav">
+      <a class="identity" href="#ufuq-premium" aria-label="Al Ufuq Universal Services home"><span class="mark" aria-hidden="true"><b>AU</b></span><span class="wordmark">AL UFUQ<small>UNIVERSAL SERVICES</small></span></a>
+      <button class="menu-toggle" aria-controls="site-nav" aria-expanded="false" type="button">Menu <span aria-hidden="true">☰</span></button>
+      <nav class="navlinks" id="site-nav" aria-label="Main navigation"><a href="#ufuq-services">Expertise</a><a href="#ufuq-work">Our Work</a><a href="#ufuq-startup">Startups</a><a href="#ufuq-about">About Us</a><a class="mobile-contact" href="#ufuq-contact">Contact</a></nav>
+      <a class="navcontact" href="#ufuq-contact">Let's talk ↗</a>
     </div>
   </header>
-  <main id="main">
-    <section class="hero dark" aria-labelledby="hero-title">
-      <div class="wrap hero-inner">
-        <div class="hero-content">
-          <p class="kicker">Your technology partner in Oman</p>
-          <h1 id="hero-title">Build smarter.<br> <span>Grow further.</span></h1>
-          <p>We design and develop AI solutions, custom software and digital experiences that help ambitious businesses solve real challenges and move forward with confidence.</p>
-          <div class="actions">
-            <a class="button button-mint" href="#contact">Start your project <span class="arrow" aria-hidden="true">↗</span></a>
-            <a class="button button-outline" href="#services">Explore our services <span class="arrow" aria-hidden="true">↓</span></a>
-          </div>
-        </div>
-        <div class="hero-media">
-          <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=85" alt="Abstract visualization of artificial intelligence technology" width="1200" height="1000" fetchpriority="high">
-          <div class="media-caption">Intelligent technology.<br>Practical business solutions.</div>
-        </div>
+  <main id="main-content">
+  <section class="hero">
+    <div class="frame">
+      <div class="hero-text">
+        <div class="eyebrow">Technology &amp; innovation company in Oman</div>
+        <h1>Engineering the<br> next <em>horizon.</em></h1>
+        <p class="lede">We create intelligent digital products and build scalable technology solutions that empower businesses, connect communities and transform everyday experiences.</p>
+        <div class="actions"><a class="primary" href="#ufuq-contact">Start your project ↗</a><a class="secondary" href="#ufuq-services">Explore services ↓</a></div>
       </div>
-    </section>
-    <div class="scope-strip">
-      <div class="wrap scope-row">
-        <span>Solutions for every stage</span>
-        <span>Founders &amp; startups</span>
-        <span>Small &amp; growing businesses</span>
-        <span>Established organizations</span>
+      <div class="art" role="img" aria-label="Abstract emerald planet and illuminated horizon">
+        <div class="orb"></div><div class="orbit"></div><div class="orbit two"></div><div class="star one"></div><div class="star two"></div><div class="star three"></div><div class="horizon"></div>
       </div>
     </div>
-    <section class="section" id="services">
-      <div class="wrap">
-        <div class="section-head">
-          <div><p class="kicker">Our services</p><h2>Technology designed around your business.</h2></div>
-          <p>From early-stage ideas to established operations, we bring the right technology and development expertise to your next step.</p>
-        </div>
-        <div class="service-grid">
-          <article class="service-card">
-            <div class="service-icon" aria-hidden="true">✳</div>
-            <h3>AI Solutions</h3>
-            <p>Intelligent assistants, process automation and AI-enabled applications that make everyday work more efficient.</p>
-            <a href="mailto:theideassolution@gmail.com?subject=AI%20Solutions%20Enquiry">Discuss AI <span aria-hidden="true">↗</span></a>
-          </article>
-          <article class="service-card">
-            <div class="service-icon" aria-hidden="true">&lt;/&gt;</div>
-            <h3>Web Applications</h3>
-            <p>Custom business platforms, portals and responsive web applications designed to grow with your organization.</p>
-            <a href="mailto:theideassolution@gmail.com?subject=Web%20Application%20Enquiry">Discuss web development <span aria-hidden="true">↗</span></a>
-          </article>
-          <article class="service-card">
-            <div class="service-icon" aria-hidden="true">▯</div>
-            <h3>Mobile Apps</h3>
-            <p>Intuitive mobile experiences that connect your customers and teams to the services they need.</p>
-            <a href="mailto:theideassolution@gmail.com?subject=Mobile%20Application%20Enquiry">Discuss mobile apps <span aria-hidden="true">↗</span></a>
-          </article>
-          <article class="service-card">
-            <div class="service-icon" aria-hidden="true">↗</div>
-            <h3>Startup IT Support</h3>
-            <p>Flexible technical expertise and ongoing development support without building a full in-house IT team.</p>
-            <a href="#startups">Explore startup support <span aria-hidden="true">→</span></a>
-          </article>
-        </div>
+  </section>
+  <div class="strip"><div class="frame"><span>Built for</span><span>Entrepreneurs &amp; startups</span><span>Small &amp; medium businesses</span><span>Enterprise teams</span></div></div>
+  <section class="frame services" id="ufuq-services">
+    <div class="headrow"><div><div class="eyebrow">Our expertise</div><h2>Technology that<br> makes a difference.</h2></div><p>We develop our own digital products and partner with organizations to solve real business challenges.</p></div>
+    <div class="servicegrid">
+      <article class="service"><div class="icon"><span aria-hidden="true">✳</span></div><h3>AI &amp; Automation</h3><p>Intelligent assistants and smarter business workflows.</p><a href="#ufuq-contact">Discuss AI ↗</a></article>
+      <article class="service"><div class="icon"><span aria-hidden="true">▦</span></div><h3>Digital Products</h3><p>Proprietary platforms and marketplace experiences designed for real-world needs.</p><a href="#ufuq-work">Explore our work ↗</a></article>
+      <article class="service"><div class="icon"><span aria-hidden="true">&lt;/&gt;</span></div><h3>Web Development</h3><p>Scalable platforms, portals and web applications.</p><a href="#ufuq-contact">Discuss web ↗</a></article>
+      <article class="service"><div class="icon"><span aria-hidden="true">▯</span></div><h3>Mobile Apps</h3><p>Seamless digital experiences for customers and teams.</p><a href="#ufuq-contact">Discuss mobile ↗</a></article>
+      <article class="service"><div class="icon"><span aria-hidden="true">⇄</span></div><h3>Digital Transformation</h3><p>Modernize operations through connected software and efficient business processes.</p><a href="#ufuq-contact">Discuss transformation ↗</a></article>
+      <article class="service"><div class="icon"><span aria-hidden="true">⌘</span></div><h3>Startup IT Support</h3><p>Flexible expertise for every stage of your growth.</p><a href="#ufuq-startup">Explore support ↗</a></article>
+    </div>
+  </section>
+  <section id="ufuq-work" class="work">
+    <div class="frame project-section">
+      <div class="headrow"><div><div class="eyebrow">Products &amp; projects</div><h2>Innovation with<br> real-world purpose.</h2></div><p>We build digital products for the market and bespoke solutions for organizations.</p></div>
+      <div class="project-grid">
+        <article class="project-card"><div class="projectvisual marketplace-art"><span class="tag">Digital commerce</span><strong>AI-powered digital marketplace</strong><div class="commerce-shapes" aria-hidden="true"><span></span><span></span><span></span></div></div><div class="project-body"><h3>Connecting businesses and customers</h3><p>A digital platform that helps users discover businesses, products and services through intelligent search and location-based discovery.</p></div></article>
+        <article class="project-card"><div class="projectvisual education-art"><span class="tag">Education technology</span><strong>Education management solution</strong><div class="education-shapes" aria-hidden="true"><span></span><span></span><span></span></div></div><div class="project-body"><h3>Enabling smarter institutions</h3><p>Software designed to support educational institutions, digital operations and more efficient workflows.</p></div></article>
       </div>
-    </section>
-    <section class="section work" id="work">
-      <div class="wrap feature-grid">
-        <figure class="feature-photo">
-          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=85" alt="Illustrative image of people collaborating on a software platform" width="1200" height="900" loading="lazy">
-        </figure>
-        <div class="feature-content">
-          <p class="kicker">Selected work</p>
-          <p class="project-type">Education technology</p>
-          <h2>Sparks Technical Institute</h2>
-          <p>We built software for Sparks Technical Institute to support its digital operations and help streamline the institute's workflows.</p>
-          <p>Our approach brings together an understanding of the organization's needs, thoughtful development and practical software support.</p>
-          <a class="text-link" href="#contact">Discuss a similar project <span aria-hidden="true">↗</span></a>
-        </div>
-      </div>
-    </section>
-    <section class="section startup" id="startups">
-      <div class="wrap feature-grid">
-        <div class="feature-content">
-          <p class="kicker">For growing businesses</p>
-          <h2>Your technology team, without the full-time overhead.</h2>
-          <p>Whether you're an IT startup or a non-IT business, access technical skills and software support when you need them.</p>
-          <ul class="benefits">
-            <li><span class="check" aria-hidden="true">✓</span> Reduce in-house IT hiring costs</li>
-            <li><span class="check" aria-hidden="true">✓</span> Access development and technical expertise</li>
-            <li><span class="check" aria-hidden="true">✓</span> Launch, learn and improve faster</li>
-            <li><span class="check" aria-hidden="true">✓</span> Get ongoing support as you grow</li>
-          </ul>
-          <a class="text-link" href="#contact">Talk about your business <span aria-hidden="true">↗</span></a>
-        </div>
-        <div class="feature-photo"><img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200&q=85" alt="Illustrative image of a team working together" width="1200" height="900" loading="lazy"></div>
-      </div>
-    </section>
-    <section class="section about dark" id="about">
-      <div class="wrap">
-        <div class="section-head">
-          <div><p class="kicker">About Al Ufuq</p><h2>One technology partner.<br>From idea to what's next.</h2></div>
-          <p>Al Ufuq Universal Services partners with organizations and founders to deliver useful, reliable software. We combine development with practical support so you can focus on what matters most.</p>
-        </div>
-        <div class="approach">
-          <article><h3>Understand</h3><p>Start with your challenge, goals and audience to find the right solution.</p></article>
-          <article><h3>Build</h3><p>Design and develop software that serves the needs of your business.</p></article>
-          <article><h3>Support</h3><p>Help you launch, maintain and improve your technology as your needs evolve.</p></article>
-        </div>
-      </div>
-    </section>
-    <section class="contact" id="contact">
-      <div class="wrap">
-        <div class="contact-panel">
-          <div>
-            <p class="kicker">Contact us</p>
-            <h2>Let's turn your next idea into reality.</h2>
-            <p>Tell us what you're working on. We'd love to explore how technology can help your business.</p>
-          </div>
-          <div class="contact-actions">
-            <a class="button button-primary" href="mailto:theideassolution@gmail.com?subject=Project%20enquiry%20-%20Al%20Ufuq">Send a project enquiry <span class="arrow" aria-hidden="true">↗</span></a>
-            <a class="email" href="mailto:theideassolution@gmail.com">theideassolution@gmail.com</a>
-          </div>
-        </div>
-      </div>
-    </section>
+      <a href="#ufuq-contact">Discuss a similar project ↗</a>
+    </div>
+  </section>
+  <section id="ufuq-startup" class="frame services"><div class="headrow"><div><div class="eyebrow">For growing businesses</div><h2>Your technology team.<br>Without the overhead.</h2></div><p>Access development expertise, launch faster and receive technical support without the cost of building an entire in-house team.</p></div><a class="navcontact" style="display:inline-block;color:var(--forest);border-color:var(--forest)" href="#ufuq-contact">Explore a partnership ↗</a></section>
+  <section class="about" id="ufuq-about"><div class="frame"><div class="about-intro"><div class="eyebrow">About Al Ufuq</div><h2>Built in Oman.<br>Designed for tomorrow.</h2><p>Al Ufuq Universal Services is a technology and digital product company bringing ideas to life through software engineering, artificial intelligence and meaningful innovation.</p></div><div class="purpose"><article><h3>Our vision</h3><p>To become a leading technology company in Oman, developing innovative products and helping businesses thrive in a connected world.</p></article><article><h3>Our mission</h3><p>To deliver intelligent, reliable and accessible technology that solves real-world challenges and creates sustainable business value.</p></article></div></div></section>
+  <section class="contact" id="ufuq-contact"><div class="frame"><div><h2>Let's build what's next.</h2><p>Tell us about your next project or business challenge.</p></div><a class="primary" href="mailto:theideassolution@gmail.com?subject=Project%20enquiry%20-%20Al%20Ufuq">Get in touch ↗</a></div></section>
   </main>
-  <footer>
-    <div class="wrap">
-      <div class="footer-main">
-        <a class="brand" href="#" aria-label="Al Ufuq Universal Services home">
-          <span class="brand-mark" aria-hidden="true">AU</span>
-          <span class="brand-name">AL UFUQ<small>Universal Services</small></span>
-        </a>
-        <div class="footer-links" aria-label="Footer links">
-          <a href="#services">Services</a><a href="#work">Our Work</a><a href="#about">About Us</a><a href="#contact">Contact</a>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <span>© <span id="year">2026</span> Al Ufuq Universal Services. All rights reserved.</span>
-        <span>Based in Oman</span>
-      </div>
-    </div>
-  </footer>
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-    const toggle = document.querySelector('.menu-toggle');
-    const nav = document.getElementById('main-nav');
-    function setMenu(open) {
-      toggle.setAttribute('aria-expanded', String(open));
-      nav.classList.toggle('is-open', open);
+  <footer><div class="frame"><span>© <span id="year">2026</span> Al Ufuq Universal Services</span><span>Based in Oman · <a href="mailto:theideassolution@gmail.com">theideassolution@gmail.com</a></span></div></footer>
+</div>
+
+<script>
+  document.documentElement.classList.add('js');
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const toggle = document.querySelector('.menu-toggle');
+  const nav = document.getElementById('site-nav');
+  function setMenu(open) {
+    toggle.setAttribute('aria-expanded', String(open));
+    nav.classList.toggle('is-open', open);
+  }
+  toggle.addEventListener('click', () => setMenu(toggle.getAttribute('aria-expanded') !== 'true'));
+  nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => setMenu(false)));
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+      setMenu(false);
+      toggle.focus();
     }
-    toggle.addEventListener('click', () => setMenu(toggle.getAttribute('aria-expanded') !== 'true'));
-    nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => setMenu(false)));
-    document.addEventListener('keydown', event => {
-      if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
-        setMenu(false);
-        toggle.focus();
-      }
-    });
-    window.matchMedia('(min-width: 761px)').addEventListener('change', event => {
-      if (event.matches) setMenu(false);
-    });
-  </script>
+  });
+  const desktop = window.matchMedia('(min-width: 761px)');
+  if (desktop.addEventListener) desktop.addEventListener('change', event => {
+    if (event.matches) setMenu(false);
+  });
+</script>
 </body>
 </html>
