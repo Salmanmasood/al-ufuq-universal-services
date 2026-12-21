@@ -192,6 +192,11 @@
       #ufuq-premium .service:last-child{border-bottom:0!important}
     }
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+    #ufuq-premium .contact-links{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+    #ufuq-premium .contact-links a{min-height:48px}
+    @media(max-width:480px){
+      #ufuq-premium .contact-links{width:100%;display:grid;grid-template-columns:1fr}
+    }
   </style>
 </head>
 <body>
@@ -244,9 +249,13 @@
   </section>
   <section id="ufuq-startup" class="frame services"><div class="headrow"><div><div class="eyebrow">For growing businesses</div><h2>Your technology team.<br>Without the overhead.</h2></div><p>Access development expertise, launch faster and receive technical support without the cost of building an entire in-house team.</p></div><a class="navcontact" style="display:inline-block;color:var(--forest);border-color:var(--forest)" href="#ufuq-contact">Explore a partnership ↗</a></section>
   <section class="about" id="ufuq-about"><div class="frame"><div class="about-intro"><div class="eyebrow">About Al Ufuq</div><h2>Built in Oman.<br>Designed for tomorrow.</h2><p>Al Ufuq Universal Services is a technology and digital product company bringing ideas to life through software engineering, artificial intelligence and meaningful innovation.</p></div><div class="purpose"><article><h3>Our vision</h3><p>To become a leading technology company in Oman, developing innovative products and helping businesses thrive in a connected world.</p></article><article><h3>Our mission</h3><p>To deliver intelligent, reliable and accessible technology that solves real-world challenges and creates sustainable business value.</p></article></div></div></section>
-  <section class="contact" id="ufuq-contact"><div class="frame"><div><h2>Let's build what's next.</h2><p>Tell us about your next project or business challenge.</p></div><a class="primary" href="mailto:theideassolution@gmail.com?subject=Project%20enquiry%20-%20Al%20Ufuq">Get in touch ↗</a></div></section>
+  <section class="contact" id="ufuq-contact"><div class="frame"><div><h2>Let's build what's next.</h2><p>Tell us about your next project or business challenge.</p></div><div class="contact-links" aria-label="Contact options">
+      <a class="primary" href="https://wa.me/96892177708">WhatsApp ↗</a>
+      <a class="secondary" href="tel:+96892177708">Call +968 9217 7708</a>
+      <a class="secondary" href="mailto:theideassolution@gmail.com?subject=Project%20enquiry%20-%20Al%20Ufuq">Email us ↗</a>
+    </div></div></section>
   </main>
-  <footer><div class="frame"><span>© <span id="year">2026</span> Al Ufuq Universal Services</span><span>Based in Oman · <a href="mailto:theideassolution@gmail.com">theideassolution@gmail.com</a></span></div></footer>
+  <footer><div class="frame"><span>© <span id="year">2026</span> Al Ufuq Universal Services</span><span>Based in Oman · <a href="tel:+96892177708">+968 9217 7708</a> · <a href="mailto:theideassolution@gmail.com">theideassolution@gmail.com</a></span></div></footer>
 </div>
 
 <script>
